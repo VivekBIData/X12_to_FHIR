@@ -1,0 +1,6 @@
+# No external dependencies required (standard library only)
+
+#Install yaml suite to run the python main.py
+py -m pip install pyyaml
+
+pyyaml>=6.0

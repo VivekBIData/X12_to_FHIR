@@ -1,0 +1,18 @@
+paths:
+  inbound_dir: "./inbound"
+  archive_dir: "./archive"
+  error_dir: "./error"
+  out_fhir_dir: "./out_fhir"
+  audit_log: "./audit/events.jsonl"
+
+watch:
+  poll_seconds: 2
+  file_glob: "*.edi"
+
+runtime:
+  stop_on_error: false
+
+fhir:
+  profile_urls:
+    # Use PAS Claim profile as alignment reference (optional metadata in produced resource)
+    pas_claim_profile: "https://build.fhir.org/ig/HL7/davinci-pas/StructureDefinition-profile-claim.html"

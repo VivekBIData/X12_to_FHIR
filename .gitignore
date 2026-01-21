@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtualenv
+.venv/
+venv/
+
+# Logs / runtime folders
+audit/*.jsonl
+out_fhir/
+archive/
+error/
+inbound/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
